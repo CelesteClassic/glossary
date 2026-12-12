@@ -30,6 +30,7 @@
       <a href="#gemskip">gemskip</a><br>
       <a href="#graceframes">grace frames</a><br>
       <a href="#parity">parity</a><br>
+      <a href="#walljumping">walljumping</a><br>
       <br>
 
       <div id="spikeclip">spike clip</div><hr>
@@ -151,6 +152,18 @@
         depending on subpixels, <a href="#emptydash">empty dashes</a> <em>usually switch your x-coordinate's parity</em>, and regular forward dashes <em>usually preserve its parity</em>.
         <br><br>
         depending on subpixels, notably as a result of time spent wall sliding, time spent mid-air, time spent moving into the room's boundary, and many other factors, walljumps and diagonal dashes <em>may or may not switch your x-coordinate's parity</em>.
+        <br><br>
+      </div>
+      <br>
+
+      <div id="walljumping">walljumping</div><hr>
+      <div class="subcontent">
+        walljumps push the player away from the wall, but due to being able to <em>walljump from 2 pixels away</em>, you can walljump whilst flush with the wall, then walljump again to gain a small amount of height.
+        <br><br>
+        <img src="img/paritywalljump.mp4" width="256" height="128">
+        <br><br>
+        Your velocity <em>switches between 0.8 and 0.4</em> while wall-sliding; walljumping at <em>0.8</em> guarantees an <a href="#parity">even parity</a>, while at <em>0.4</em> guarantees an <a href="#parity">odd parity</a>.
+        <br><br>
       </div>
       <br>
 
